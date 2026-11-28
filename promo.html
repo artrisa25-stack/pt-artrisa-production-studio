@@ -499,5 +499,18 @@ const io=new IntersectionObserver(es=>{
 },{threshold:.12,rootMargin:"0px 0px -6% 0px"});
 document.querySelectorAll(".rv").forEach(el=>io.observe(el));
 </script>
+
+  <script>
+(function(){
+  try{
+    var s=sessionStorage.getItem("artrisa_u");
+    if(s){var p=JSON.parse(s); if(p&&p.token) return;}
+  }catch(e){}
+  var u=new URLSearchParams(location.search);
+  var body=JSON.stringify({type:"promo_page",pid:null,source:(u.get("utm_source")||"").slice(0,40),campaign:(u.get("utm_campaign")||"").slice(0,60)});
+  try{fetch("/api/track",{method:"POST",headers:{"Content-Type":"application/json"},body:body,keepalive:true}).catch(function(){})}catch(e){}
+})();
+</script>
+  
 </body>
 </html>
