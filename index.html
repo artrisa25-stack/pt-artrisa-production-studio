@@ -2743,6 +2743,7 @@ VIEWS.statistik=async()=>{
       <div class="d-stat"><small>Persentase klik</small><b>${ctr}%</b></div>
       <div class="d-stat"><small>Klik Ambil Promo</small><b>${klikPromo}</b></div>
       <div class="d-stat"><small>Kunjungan halaman promo</small><b>${kunjPromo}</b></div>
+      <div class="d-stat"><small>Klik WA dari halaman promo</small><b>${ALL.filter(x=>x.type==="promo_wa").length}</b></div>
     </div>
     <h4>Promo (Meta Ads) per sumber</h4>
     <div class="d-table"><table><thead><tr><th>Sumber · kampanye</th><th>Klik tombol promo</th><th>Kunjungan halaman promo</th></tr></thead><tbody>${tblP(pSrc,x=>x)}</tbody></table></div>
