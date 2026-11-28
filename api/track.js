@@ -5,7 +5,7 @@ const SB_URL = process.env.SUPABASE_URL || 'https://spqivuqidqgtcivrddtm.supabas
 const SB_SERVICE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY || '';
 
 // Jenis catatan yang diizinkan
-const ALLOWED_TYPES = ['view', 'wa', 'promo', 'promo_page'];
+const ALLOWED_TYPES = ['view', 'wa', 'promo', 'promo_page', 'landing', 'promo_wa'];
 
 // Batas sederhana per IP: 60 permintaan per menit
 const WINDOW_MS = 60 * 1000;
