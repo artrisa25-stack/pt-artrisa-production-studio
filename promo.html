@@ -4,178 +4,177 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Promo Akhir Tahun 2026 — Website ARTRISA</title>
-<meta name="description" content="Promo akhir tahun 2026: website usaha dengan server, domain, aplikasi kasir, dan catatan keuangan. Berlaku sampai 30 Desember 2026.">
+<meta name="description" content="Promo akhir tahun 2026: website usaha, aplikasi kasir, catatan keuangan, dan sepuluh contoh aplikasi untuk berbagai usaha. Berlaku sampai 30 Desember 2026.">
 <link rel="icon" href="logo-artrisa.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--b:#0B3D91;--b2:#061a4a;--b3:#1255c0;--y:#FFC800;--wa:#25D366;--wa2:#1ebe5a;--t:#0d1b3d;--m:#4b5676}
+:root{--b:#0B3D91;--b2:#061a4a;--b3:#1255c0;--y:#FFC800;--wa:#25D366;--wa2:#1ebe5a;--t:#0d1b3d;--m:#4b5676;--ok:#15803d;--bad:#b91c1c;--warn:#b45309}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:var(--t);background:#eaf0fc;min-height:100vh;overflow-x:hidden;-webkit-font-smoothing:antialiased}
-body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(42vmax 42vmax at 10% 8%,rgba(255,200,0,.28),transparent 60%),radial-gradient(48vmax 48vmax at 92% 24%,rgba(26,79,168,.3),transparent 62%),radial-gradient(44vmax 44vmax at 40% 100%,rgba(11,61,145,.22),transparent 60%)}
 a{color:inherit;text-decoration:none}
+button,input,select{font-family:inherit}
 img{max-width:100%;display:block}
-.wrap{max-width:1100px;margin:auto;padding:0 18px}
-.glass{background:rgba(255,255,255,.66);-webkit-backdrop-filter:blur(18px) saturate(170%);backdrop-filter:blur(18px) saturate(170%);border:1px solid rgba(255,255,255,.85);border-radius:22px;box-shadow:0 10px 34px rgba(11,61,145,.13)}
-
-/* header */
-header{position:sticky;top:0;z-index:50;background:rgba(11,61,145,.82);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);box-shadow:0 2px 14px rgba(0,0,0,.2)}
-.hd{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 0}
-.brand{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.wrap{max-width:1180px;margin:auto;padding:0 18px}
+/* kartu: putih transparan di HP (ringan), kaca blur hanya di desktop */
+.glass{background:rgba(255,255,255,.9);border:1px solid rgba(255,255,255,.9);border-radius:20px;box-shadow:0 8px 26px rgba(11,61,145,.12)}
+@media(min-width:900px){.glass{background:rgba(255,255,255,.66);-webkit-backdrop-filter:blur(18px) saturate(170%);backdrop-filter:blur(18px) saturate(170%)}}
+header{background:var(--b);box-shadow:0 2px 12px rgba(0,0,0,.2);position:sticky;top:0;z-index:50}
+.hd{display:flex;align-items:center;padding:11px 0}
+.brand{display:flex;align-items:center;gap:10px}
 .brand img{width:32px;height:32px;object-fit:contain}
 .brand-name{color:var(--y);font-weight:900;font-size:13px;letter-spacing:5px;border-left:1px solid rgba(255,255,255,.25);padding-left:10px}
-
 /* hero */
-.hero{background:linear-gradient(135deg,var(--b2) 0%,var(--b) 48%,var(--b3) 100%);color:#fff;border-radius:0 0 34px 34px;padding:48px 0 64px;text-align:center;position:relative;overflow:hidden;isolation:isolate}
-.orb{position:absolute;border-radius:50%;filter:blur(60px);z-index:-1;opacity:.7;pointer-events:none}
-.orb.a{width:340px;height:340px;background:rgba(255,200,0,.35);left:-100px;top:-120px}
-.orb.b{width:420px;height:420px;background:rgba(90,170,255,.45);right:-130px;bottom:-160px}
+.hero{background:linear-gradient(135deg,var(--b2) 0%,var(--b) 48%,var(--b3) 100%);color:#fff;border-radius:0 0 30px 30px;padding:46px 0 60px;text-align:center}
 .eyebrow{display:inline-block;font-size:11px;font-weight:800;letter-spacing:1.6px;color:#cddaff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);padding:6px 14px;border-radius:99px}
-.promo-big{font-size:clamp(38px,9vw,88px);font-weight:900;line-height:.95;letter-spacing:-2px;margin:16px 0 10px;color:var(--y)}
-.deadline{display:inline-block;background:var(--y);color:#111;font-weight:900;font-size:clamp(13px,3.6vw,15px);padding:9px 18px;border-radius:99px;box-shadow:0 8px 24px rgba(255,200,0,.35)}
+.promo-big{font-size:clamp(38px,9vw,84px);font-weight:900;line-height:.95;letter-spacing:-2px;margin:16px 0 10px;color:var(--y)}
+.deadline{display:inline-block;background:var(--y);color:#111;font-weight:900;font-size:clamp(13px,3.6vw,15px);padding:9px 18px;border-radius:99px}
 .hero h2{font-size:clamp(22px,4.6vw,36px);font-weight:900;letter-spacing:-1px;margin-top:20px}
 .hero p{color:#d6e2ff;font-size:clamp(14px,3.8vw,16px);max-width:560px;margin:12px auto 0;line-height:1.6}
 .btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:24px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:99px;font-weight:800;font-size:15px;min-height:52px;transition:transform .2s,box-shadow .2s,background .2s;text-align:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:99px;font-weight:800;font-size:15px;min-height:50px;border:0;cursor:pointer;text-align:center}
 .btn:active{transform:scale(.97)}
-.btn-wa{background:var(--wa);color:#fff;box-shadow:0 10px 26px rgba(37,211,102,.38)}
-.btn-wa:hover{background:var(--wa2);transform:translateY(-2px)}
+.btn-wa{background:var(--wa);color:#fff}.btn-wa:hover{background:var(--wa2)}
 .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35)}
-.btn-ghost:hover{background:rgba(255,255,255,.2)}
-
-/* sections */
-section{padding:44px 0}
+.btn-b{background:var(--b);color:#fff}.btn-b:hover{background:var(--b3)}
+.btn-y{background:var(--y);color:#111}
+.btn-g{background:rgba(11,61,145,.08);color:var(--b)}
+.btn-del{background:transparent;color:var(--bad);padding:4px 8px;min-height:auto;font-size:12px}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+/* umum */
+section{padding:42px 0}
 .label{font-size:11px;font-weight:800;letter-spacing:1.3px;color:var(--b)}
-h3.sec{font-size:clamp(22px,4vw,30px);font-weight:900;letter-spacing:-.6px;margin:6px 0 18px}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+h3.sec{font-size:clamp(22px,4vw,30px);font-weight:900;letter-spacing:-.6px;margin:6px 0 10px}
+.sub{color:var(--m);font-size:15px;max-width:680px;line-height:1.7;margin-bottom:22px}
+.grid3{display:grid;grid-template-columns:1fr;gap:12px}
+.grid4{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .card{padding:20px}
 .card b{display:block;font-size:15px;margin-bottom:6px}
 .card p{font-size:13px;color:var(--m);line-height:1.6}
-.num{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--b),var(--b3));color:#fff;font-weight:900;display:grid;place-items:center;margin-bottom:10px;box-shadow:0 6px 16px rgba(11,61,145,.3)}
-
+.num{width:38px;height:38px;border-radius:50%;background:var(--b);color:#fff;font-weight:900;display:grid;place-items:center;margin-bottom:10px}
+/* aplikasi */
+.apps{display:grid;grid-template-columns:1fr;gap:12px}
+.app{display:flex;gap:14px;align-items:flex-start;padding:18px;text-align:left;cursor:pointer;width:100%;border:0}
+.app:focus-visible,.pkt:focus-visible,.x:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+.app .ic{width:46px;height:46px;flex-shrink:0;border-radius:14px;background:linear-gradient(135deg,var(--b),var(--b3));display:grid;place-items:center;font-size:22px}
+.app .kat{font-size:10px;font-weight:800;color:var(--b);letter-spacing:.6px}
+.app h4{font-size:17px;font-weight:900;margin:2px 0 4px}
+.app p{font-size:13px;color:var(--m);line-height:1.55}
+.app .go{font-size:13px;font-weight:800;color:var(--b);margin-top:6px}
 /* paket */
-.paket3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}
-.pkt{display:flex;flex-direction:column;padding:24px;text-align:left;cursor:pointer;position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s}
-.pkt:hover{transform:translateY(-6px);box-shadow:0 22px 46px rgba(11,61,145,.22)}
-.pkt:active{transform:scale(.985)}
-.pkt.hot{border:2px solid var(--y)}
+.paket3{display:grid;grid-template-columns:1fr;gap:14px}
+.pkt{display:flex;flex-direction:column;padding:22px;text-align:left;cursor:pointer;position:relative;width:100%;border:0;font:inherit;color:inherit}
+.pkt.hot{outline:2px solid var(--y)}
 .badge{position:absolute;top:14px;right:14px;background:var(--y);color:#111;font-size:10px;font-weight:900;padding:5px 10px;border-radius:99px}
-.pl{font-size:11px;font-weight:800;color:var(--b);letter-spacing:.5px;min-height:30px}
-.pkt h4{font-size:clamp(20px,4vw,24px);font-weight:900;margin:4px 0}
-.price{font-size:clamp(30px,7vw,38px);font-weight:900;color:var(--b);margin:6px 0 2px;line-height:1.1}
+.pl{font-size:11px;font-weight:800;color:var(--b);letter-spacing:.5px;min-height:28px;padding-right:90px}
+.pkt h4{font-size:22px;font-weight:900;margin:4px 0}
+.price{font-size:clamp(28px,7vw,36px);font-weight:900;color:var(--b);margin:6px 0 2px;line-height:1.1}
 .price small{font-size:14px;color:var(--m);font-weight:700}
-.sub{font-size:12px;color:var(--m);font-weight:700;min-height:34px}
-.pkt ul{margin:12px 0 16px 18px;font-size:14px;line-height:1.85;color:#1f2a4a;flex:1}
+.subp{font-size:12px;color:var(--m);font-weight:700;min-height:32px}
+.pkt ul{margin:12px 0 16px 18px;font-size:14px;line-height:1.8;color:#1f2a4a;flex:1}
 .pkt .hint{font-size:12px;color:var(--b);font-weight:800;margin-bottom:10px}
 .pkt .btn{width:100%;margin-top:auto}
-
-/* sosmed */
-.sosmed{margin-top:16px;padding:24px;display:grid;gap:16px;align-items:center}
-.sosmed h4{font-size:20px;font-weight:900;margin-bottom:6px}
+.sosmed{margin-top:14px;padding:22px;display:grid;gap:14px}
+.sosmed h4{font-size:19px;font-weight:900;margin-bottom:6px}
 .sosmed p{font-size:13px;color:var(--m);line-height:1.6}
 .sosmed .coret{font-size:14px;color:var(--m)}
 .sosmed .coret s{margin-right:6px}
-.sosmed .baru{font-size:30px;font-weight:900;color:var(--b)}
+.sosmed .baru{font-size:28px;font-weight:900;color:var(--b)}
 .sosmed .baru small{font-size:14px;color:var(--m);font-weight:700}
-@media(min-width:700px){.sosmed{grid-template-columns:1fr auto}}
-
-/* contoh hasil kerja */
-.showcase{display:grid;gap:22px}
-.show-row{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center;padding:22px}
-.show-row.rev{grid-template-columns:1fr 1.1fr}
-.show-row.rev .show-stage{order:2}
-.show-stage{position:relative;border-radius:22px;padding:28px 22px;min-height:320px;display:grid;place-items:center;background:radial-gradient(circle at 30% 20%,#ffffff 0%,#e3ebfc 50%,#c6d6f4 100%);overflow:hidden}
-.show-stage img{position:relative;z-index:1;max-height:340px;width:auto;height:auto;max-width:100%;object-fit:contain;filter:drop-shadow(0 18px 30px rgba(11,61,145,.28))}
+/* contoh hasil */
+.show-row{display:grid;grid-template-columns:1fr;gap:18px;padding:16px;margin-bottom:18px}
+.show-stage{position:relative;border-radius:18px;padding:22px 16px;min-height:240px;display:grid;place-items:center;background:linear-gradient(160deg,#ffffff,#dfe8fb);overflow:hidden}
+.show-stage img{position:relative;z-index:1;max-height:300px;width:auto;max-width:100%;object-fit:contain}
 .show-stage .ph{position:absolute;z-index:0;font-size:12px;font-weight:700;color:var(--m)}
 .show-body .tag{display:inline-block;font-size:10px;font-weight:800;letter-spacing:.8px;padding:5px 10px;border-radius:99px;background:#e7efff;color:var(--b)}
 .show-body .tag.tinggi{background:var(--y);color:#111}
-.show-body h4{font-size:24px;font-weight:900;letter-spacing:-.5px;margin:12px 0 8px}
+.show-body h4{font-size:22px;font-weight:900;margin:10px 0 6px}
 .show-body p{font-size:14px;color:var(--m);line-height:1.7}
-.show-body ul{list-style:none;margin:14px 0 0;display:grid;gap:8px}
-.show-body li{font-size:13px;color:#1f2a4a;display:flex;gap:8px;align-items:flex-start;line-height:1.5}
-.show-body li::before{content:"✓";color:#16a34a;font-weight:900;flex-shrink:0}
-.lvl{display:flex;gap:5px;align-items:center;margin-top:16px;font-size:11px;font-weight:800;color:var(--m)}
-.lvl i{width:24px;height:6px;border-radius:99px;background:#d6def0;display:block}
-.lvl i.on{background:var(--b)}
-.lvl.tinggi i.on{background:var(--y)}
-.lvl span{margin-left:6px;letter-spacing:.4px}
-
+.show-body ul{list-style:none;margin:12px 0 0;display:grid;gap:7px}
+.show-body li{font-size:13px;color:#1f2a4a;display:flex;gap:8px;line-height:1.5}
+.show-body li::before{content:"✓";color:#16a34a;font-weight:900}
 /* alur */
-.step{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
-
+.step{display:grid;grid-template-columns:1fr;gap:12px}
 /* faq */
 .faq{max-width:760px;margin:0 auto;display:grid;gap:10px}
 .faq details{padding:14px 18px}
 .faq summary{font-weight:800;cursor:pointer;font-size:15px}
 .faq p{font-size:14px;color:var(--m);margin-top:8px;line-height:1.6}
-
 /* penutup */
-.close{background:linear-gradient(135deg,var(--b2),var(--b));color:#fff;text-align:center;padding:42px 22px;border-radius:26px;margin:20px 0 40px}
-.close h3{font-size:clamp(22px,5vw,34px);font-weight:900;letter-spacing:-.8px}
-.close p{color:#d6e2ff;margin-top:8px}
+.close{background:linear-gradient(135deg,var(--b2),var(--b));color:#fff;text-align:center;padding:38px 22px;border-radius:24px;margin:10px 0 36px}
+.close h3{font-size:clamp(22px,5vw,32px);font-weight:900}
+.close p{color:#d6e2ff;margin:8px 0 18px}
 footer{text-align:center;font-size:12px;color:var(--m);padding:8px 0 30px;line-height:1.7}
-
 /* pop up */
-.ov{position:fixed;inset:0;z-index:200;background:rgba(6,26,74,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;padding:14px}
+.ov{position:fixed;inset:0;z-index:200;background:rgba(6,26,74,.6);display:none;align-items:center;justify-content:center;padding:12px}
 .ov.show{display:flex}
-.modal{width:min(640px,100%);max-height:92vh;overflow:auto;border-radius:24px;background:rgba(255,255,255,.96);box-shadow:0 30px 80px rgba(3,15,50,.45);padding:20px;position:relative}
-.x{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:50%;border:0;background:rgba(15,23,42,.08);font-size:22px;cursor:pointer;line-height:1}
-.modal h3{font-size:20px;font-weight:900;margin:2px 36px 4px 0}
-.modal .mdesc{font-size:13px;color:var(--m);margin-bottom:14px;line-height:1.6}
-.mock{border-radius:16px;overflow:hidden;background:#fff;border:1px solid #dbe4f5;box-shadow:0 10px 28px rgba(11,61,145,.15)}
-.mock-bar{display:flex;align-items:center;gap:6px;padding:9px 12px;background:#eef3fc;border-bottom:1px solid #dbe4f5}
-.mock-bar i{width:9px;height:9px;border-radius:50%;background:#ff6b6b}.mock-bar i:nth-child(2){background:#ffc800}.mock-bar i:nth-child(3){background:#25d366}
-.mock-bar span{margin-left:8px;font-size:11px;color:#4b5676;background:#fff;padding:3px 10px;border-radius:99px;flex:1;text-align:center;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
-.mock-hero{background:linear-gradient(135deg,#061a4a,#0B3D91 60%,#1255c0);color:#fff;padding:18px 16px}
-.mock-hero b{display:block;font-size:17px;font-weight:900;color:#FFC800}
-.mock-hero small{font-size:11px;color:#d6e2ff}
-.mock-btns{display:flex;gap:6px;margin-top:10px}
-.mock-btns span{font-size:10px;font-weight:800;padding:6px 11px;border-radius:99px;background:#25d366;color:#fff}
-.mock-btns span.g{background:rgba(255,255,255,.2)}
-.mock-body{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:12px}
-.mock-body div{background:#f1f5fd;border-radius:10px;height:54px}
-.mock-body div:nth-child(2){background:#fff4cc}
-.mock-body div:nth-child(3){background:#e2f7ea}
-.app{display:grid;grid-template-columns:1.1fr 1fr;gap:8px;padding:12px;background:#f7f9ff}
-.app .kas{background:#fff;border-radius:12px;padding:10px;border:1px solid #e3eaf8}
-.app .kas b{font-size:11px;color:#0B3D91}
-.app .kas .ln{display:flex;justify-content:space-between;font-size:10px;color:#4b5676;padding:4px 0;border-bottom:1px dashed #e3eaf8}
-.app .kas .tot{font-size:12px;font-weight:900;color:#0B3D91;margin-top:6px;display:flex;justify-content:space-between}
-.chart{display:flex;align-items:flex-end;gap:6px;height:90px;padding:6px 2px}
-.chart i{flex:1;background:linear-gradient(180deg,#FFC800,#0B3D91);border-radius:6px 6px 2px 2px;height:var(--h)}
-.app .kas .pill{display:inline-block;font-size:9px;font-weight:800;background:#d9f7e3;color:#15803d;padding:2px 7px;border-radius:99px;margin-top:6px}
-.mlist{margin:14px 0 0;font-size:13px;color:#1f2a4a;line-height:1.8;padding-left:18px}
-.mbtn{width:100%;margin-top:14px}
-
-/* reveal */
-.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
-.rv.in{opacity:1;transform:none}
-.rv.d1{transition-delay:.08s}.rv.d2{transition-delay:.16s}.rv.d3{transition-delay:.24s}
-
-/* responsive */
-@media(max-width:900px){
-  .paket3{grid-template-columns:1fr;gap:14px}
-  .grid3{grid-template-columns:1fr}
-  .grid4{grid-template-columns:1fr 1fr}
-  .show-row,.show-row.rev{grid-template-columns:1fr;gap:18px;padding:14px}
-  .show-row.rev .show-stage{order:0}
-  .show-stage{min-height:260px;padding:20px 14px}
+@media(min-width:900px){.ov{-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}}
+.modal{width:min(980px,100%);max-height:92vh;overflow:auto;border-radius:22px;background:#fff;box-shadow:0 24px 60px rgba(3,15,50,.4);padding:18px;position:relative}
+.x{position:absolute;top:10px;right:10px;width:38px;height:38px;border-radius:50%;border:0;background:rgba(15,23,42,.08);font-size:22px;cursor:pointer;z-index:2}
+.modal h2{font-size:22px;font-weight:900;padding-right:44px;letter-spacing:-.4px}
+.mgrid{display:grid;gap:12px;grid-template-columns:1fr}
+.blok{padding:14px 16px;border-radius:14px;background:#f5f8ff;border:1px solid #e1e9f8}
+.blok b{display:block;font-size:12px;font-weight:800;color:var(--b);letter-spacing:.5px;margin-bottom:4px}
+.blok p{font-size:14px;color:#1f2a4a;line-height:1.6}
+.demo{border-radius:16px;background:#fff;border:1px solid #dbe4f5;padding:16px}
+.demo-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;gap:8px}
+.demo-head span{font-size:11px;font-weight:800;color:#fff;background:var(--wa);padding:4px 10px;border-radius:99px;white-space:nowrap}
+.li{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 0;border-bottom:1px dashed #e3eaf8;font-size:14px}
+.li:last-child{border-bottom:0}
+.li small{color:var(--m);font-size:12px}
+.tot{display:flex;justify-content:space-between;font-weight:900;font-size:17px;color:var(--b);margin-top:10px}
+.stat{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.stat div{background:#f5f8ff;border-radius:12px;padding:10px;text-align:center}
+.stat b{display:block;font-size:15px;font-weight:900}
+.stat span{font-size:11px;color:var(--m)}
+.pill{display:inline-block;font-size:11px;font-weight:800;padding:3px 9px;border-radius:99px}
+.p-ok{background:#d9f7e3;color:var(--ok)}.p-warn{background:#fef3c7;color:var(--warn)}.p-bad{background:#fee2e2;color:var(--bad)}.p-info{background:#e7efff;color:var(--b)}
+.grid2{display:grid;grid-template-columns:1fr;gap:8px}
+input,select{width:100%;padding:11px 12px;border-radius:12px;border:1px solid rgba(11,61,145,.18);background:#fff;font-size:14px;color:var(--t)}
+.chip{display:inline-block;padding:8px 12px;border-radius:99px;border:1px solid rgba(11,61,145,.2);background:#fff;font-size:13px;font-weight:700;cursor:pointer;margin:0 6px 6px 0}
+.chip.on{background:var(--b);color:#fff;border-color:var(--b)}
+.chip:disabled{opacity:.35;text-decoration:line-through;cursor:not-allowed}
+.qty{display:flex;align-items:center;gap:6px}
+.qty button{width:30px;height:30px;border-radius:50%;border:0;background:var(--b);color:#fff;font-weight:900;cursor:pointer}
+.qty span{min-width:24px;text-align:center;font-weight:800}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.row .btn{flex:1 1 auto}
+.muted{font-size:12px;color:var(--m)}
+.msg{font-size:13px;margin-top:10px;padding:10px 12px;border-radius:12px;background:#ecfdf3;color:var(--ok);font-weight:700;display:none}
+.msg.show{display:block}
+.msg.bad{background:#fee2e2;color:var(--bad)}
+.bar{height:10px;border-radius:99px;background:#e3eaf8;overflow:hidden;margin:8px 0 4px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--b),var(--y));border-radius:99px}
+pre.wa{white-space:pre-wrap;font-family:inherit;font-size:13px;background:#e8fbef;border-radius:12px;padding:12px;margin:10px 0;color:#14532d;line-height:1.5}
+/* desktop */
+@media(min-width:700px){
+  .grid3{grid-template-columns:repeat(3,1fr)}
+  .grid4{grid-template-columns:repeat(4,1fr)}
+  .apps{grid-template-columns:repeat(2,1fr);gap:16px}
+  .paket3{grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}
+  .sosmed{grid-template-columns:1fr auto;align-items:center}
+  .show-row{grid-template-columns:1fr 1fr;align-items:center;padding:20px}
+  .show-row.rev .show-stage{order:2}
+  .step{grid-template-columns:repeat(4,1fr)}
+}
+@media(min-width:900px){
+  .modal{padding:26px}
+  .modal h2{font-size:26px}
+  .mgrid{grid-template-columns:1fr 1.25fr;align-items:start}
+  .app h4{font-size:19px}
 }
 @media(max-width:560px){
   .wrap{padding:0 14px}
-  .hero{padding:34px 0 46px;border-radius:0 0 26px 26px}
-  .grid4{grid-template-columns:1fr}
+  .hero{padding:34px 0 46px}
   .btns{flex-direction:column;align-items:stretch}
   .btn{width:100%}
-  .brand{letter-spacing:2.5px;font-size:12px}
-  .pkt{padding:20px}
-  .app{grid-template-columns:1fr}
-  .mock-body{grid-template-columns:1fr 1fr}
-  .modal{padding:16px;border-radius:20px}
-  .show-body h4{font-size:20px}
+  .brand{letter-spacing:2.5px}
+  .modal{padding:14px;border-radius:18px}
+  .stat{grid-template-columns:1fr 1fr 1fr}
 }
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}.rv{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
@@ -187,7 +186,6 @@ footer{text-align:center;font-size:12px;color:var(--m);padding:8px 0 30px;line-h
 </header>
 
 <div class="hero">
-  <div class="orb a"></div><div class="orb b"></div>
   <div class="wrap">
     <span class="eyebrow">LAYANAN WEBSITE TERPADU</span>
     <div class="promo-big">PROMO AKHIR TAHUN 2026</div>
@@ -196,22 +194,31 @@ footer{text-align:center;font-size:12px;color:var(--m);padding:8px 0 30px;line-h
     <p>Website, aplikasi kasir, dan catatan keuangan dalam satu tim. Biaya jelas. Tayang dalam hitungan hari kerja.</p>
     <div class="btns">
       <a class="btn btn-wa" href="https://wa.me/6282261275447?text=Halo%20ARTRISA%2C%20saya%20mau%20ambil%20Promo%20Website%20akhir%20tahun%202026" target="_blank" rel="noopener">Konsultasi Gratis via WhatsApp</a>
-      <a class="btn btn-ghost" href="#paket">Lihat Paket</a>
+      <a class="btn btn-ghost" href="#aplikasi">Lihat Aplikasi</a>
     </div>
   </div>
 </div>
 
-<section id="paket">
+<section id="aplikasi">
   <div class="wrap">
-    <div class="label rv">PAKET PROMO</div>
-    <h3 class="sec rv">Pilih sesuai usaha Anda.</h3>
+    <div class="label">CONTOH APLIKASI</div>
+    <h3 class="sec">Sepuluh aplikasi untuk berbagai usaha.</h3>
+    <p class="sub">Pilih yang sesuai dengan usaha Anda, lalu coba demonya langsung. Semua tombolnya bisa dipakai.</p>
+    <div class="apps" id="daftar"></div>
+  </div>
+</section>
+
+<section id="paket" style="padding-top:0">
+  <div class="wrap">
+    <div class="label">PAKET PROMO</div>
+    <h3 class="sec">Pilih sesuai usaha Anda.</h3>
     <div class="paket3">
 
-      <div class="glass pkt rv" onclick="openDemo('siap')" role="button" tabindex="0">
+      <button class="glass pkt" onclick="openDemo('siap')">
         <div class="pl">LAYANAN HALAMAN TUNGGAL</div>
         <h4>Website Siap Pakai</h4>
         <div class="price">Rp599.000 <small>/ tahun</small></div>
-        <div class="sub">Sudah termasuk server dan domain</div>
+        <div class="subp">Sudah termasuk server dan domain</div>
         <ul>
           <li>Profil usaha, layanan, dan foto</li>
           <li>Peta lokasi Google Maps</li>
@@ -221,13 +228,13 @@ footer{text-align:center;font-size:12px;color:var(--m);padding:8px 0 30px;line-h
         </ul>
         <div class="hint">Klik untuk lihat contoh →</div>
         <a class="btn btn-wa" href="https://wa.me/6282261275447?text=Halo%20ARTRISA%2C%20saya%20pilih%20Website%20Siap%20Pakai%20Rp599.000" target="_blank" rel="noopener" onclick="event.stopPropagation()">Pilih Paket Ini</a>
-      </div>
+      </button>
 
-      <div class="glass pkt rv d1" onclick="openDemo('dasar')" role="button" tabindex="0">
+      <button class="glass pkt" onclick="openDemo('dasar')">
         <div class="pl">UNTUK USAHA YANG INGIN TAMPIL PROFESIONAL</div>
         <h4>Kelas Dasar</h4>
         <div class="price">Rp2.000.000 <small>sekali bayar</small></div>
-        <div class="sub">Ditambah server dan domain Rp400.000 per bulan</div>
+        <div class="subp">Ditambah server dan domain Rp400.000 per bulan</div>
         <ul>
           <li>Sampai 5 halaman</li>
           <li>Profil usaha, galeri foto, dan kontak</li>
@@ -238,14 +245,14 @@ footer{text-align:center;font-size:12px;color:var(--m);padding:8px 0 30px;line-h
         </ul>
         <div class="hint">Klik untuk lihat contoh →</div>
         <a class="btn btn-wa" href="https://wa.me/6282261275447?text=Halo%20ARTRISA%2C%20saya%20tertarik%20Kelas%20Dasar" target="_blank" rel="noopener" onclick="event.stopPropagation()">Pilih Kelas Dasar</a>
-      </div>
+      </button>
 
-      <div class="glass pkt hot rv d2" onclick="openDemo('madya')" role="button" tabindex="0">
+      <button class="glass pkt hot" onclick="openDemo('madya')">
         <span class="badge">PALING LENGKAP</span>
         <div class="pl">UNTUK USAHA DENGAN BANYAK PRODUK</div>
         <h4>Kelas Madya</h4>
         <div class="price">Rp3.500.000 <small>sekali bayar</small></div>
-        <div class="sub">Ditambah server dan domain Rp400.000 per bulan</div>
+        <div class="subp">Ditambah server dan domain Rp400.000 per bulan</div>
         <ul>
           <li>5 sampai 10 halaman</li>
           <li>Katalog produk dengan foto dan harga</li>
@@ -256,11 +263,11 @@ footer{text-align:center;font-size:12px;color:var(--m);padding:8px 0 30px;line-h
         </ul>
         <div class="hint">Klik untuk lihat contoh →</div>
         <a class="btn btn-wa" href="https://wa.me/6282261275447?text=Halo%20ARTRISA%2C%20saya%20tertarik%20Kelas%20Madya" target="_blank" rel="noopener" onclick="event.stopPropagation()">Pilih Kelas Madya</a>
-      </div>
+      </button>
 
     </div>
 
-    <div class="glass sosmed rv">
+    <div class="glass sosmed">
       <div>
         <h4>Tambah Kelola Media Sosial</h4>
         <p>Opsi tambahan untuk Kelas Dasar dan Kelas Madya. Konten rutin setiap bulan, lengkap dengan desain dan caption.</p>
@@ -273,213 +280,464 @@ footer{text-align:center;font-size:12px;color:var(--m);padding:8px 0 30px;line-h
   </div>
 </section>
 
-<section id="contoh">
+<section style="padding-top:0">
   <div class="wrap">
-    <div class="label rv">CONTOH HASIL KERJA</div>
-    <h3 class="sec rv">Website yang sudah kami bangun.</h3>
-    <p class="rv" style="font-size:14px;color:var(--m);margin:-8px 0 26px;max-width:640px;line-height:1.7">Dua contoh dengan tingkat kompleksitas berbeda, dari toko online lengkap sampai profil kantor hukum.</p>
+    <div class="label">CONTOH HASIL KERJA</div>
+    <h3 class="sec">Website yang sudah kami bangun.</h3>
+    <p class="sub">Dua contoh dengan tingkat kompleksitas berbeda, dari toko online lengkap sampai profil kantor hukum.</p>
 
-    <div class="showcase">
+    <div class="glass show-row">
+      <div class="show-stage">
+        <span class="ph">Gambar contoh website marketplace</span>
+        <img src="mockup-marketplace.png" alt="Contoh website marketplace di laptop dan HP" loading="lazy" width="520" height="340" onerror="this.style.display='none'">
+      </div>
+      <div class="show-body">
+        <span class="tag tinggi">KOMPLEKSITAS TINGGI</span>
+        <h4>Website Marketplace</h4>
+        <p>Toko online dengan katalog produk, kategori, promo, dan pencarian. Tampilannya konsisten di laptop maupun HP.</p>
+        <ul>
+          <li>Katalog produk lengkap dengan kategori dan harga</li>
+          <li>Pencarian, promo, dan keranjang belanja</li>
+          <li>Menu navigasi khusus untuk tampilan HP</li>
+        </ul>
+      </div>
+    </div>
 
-      <article class="glass show-row rv">
-        <div class="show-stage">
-          <span class="ph">Gambar contoh website marketplace</span>
-          <img src="mockup-marketplace.png" alt="Contoh website marketplace di laptop dan HP" loading="lazy" onerror="this.style.display='none'">
-        </div>
-        <div class="show-body">
-          <span class="tag tinggi">KOMPLEKSITAS TINGGI</span>
-          <h4>Website Marketplace</h4>
-          <p>Toko online dengan katalog produk, kategori, promo, dan pencarian. Tampilannya konsisten di laptop maupun HP.</p>
-          <div class="lvl tinggi"><i class="on"></i><i class="on"></i><i class="on"></i><span>TINGKAT TINGGI</span></div>
-          <ul>
-            <li>Katalog produk lengkap dengan kategori dan harga</li>
-            <li>Pencarian, promo, dan keranjang belanja</li>
-            <li>Menu navigasi khusus untuk tampilan HP</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="glass show-row rev rv d1">
-        <div class="show-stage">
-          <span class="ph">Gambar contoh website kantor hukum</span>
-          <img src="mockup-hukum.png" alt="Contoh website kantor hukum di HP" loading="lazy" onerror="this.style.display='none'">
-        </div>
-        <div class="show-body">
-          <span class="tag">KOMPLEKSITAS SEDANG</span>
-          <h4>Website Kantor Hukum</h4>
-          <p>Profil kantor hukum dengan halaman layanan per bidang, profil tim, dan tombol konsultasi yang selalu terlihat.</p>
-          <div class="lvl"><i class="on"></i><i class="on"></i><i></i><span>TINGKAT SEDANG</span></div>
-          <ul>
-            <li>Halaman layanan untuk setiap bidang hukum</li>
-            <li>Profil tim dan artikel edukasi</li>
-            <li>Tombol konsultasi di setiap halaman</li>
-          </ul>
-        </div>
-      </article>
-
+    <div class="glass show-row">
+      <div class="show-stage">
+        <span class="ph">Gambar contoh website kantor hukum</span>
+        <img src="mockup-hukum.png" alt="Contoh website kantor hukum di HP" loading="lazy" width="520" height="340" onerror="this.style.display='none'">
+      </div>
+      <div class="show-body">
+        <span class="tag">KOMPLEKSITAS SEDANG</span>
+        <h4>Website Kantor Hukum</h4>
+        <p>Profil kantor hukum dengan halaman layanan per bidang, profil tim, dan tombol konsultasi yang selalu terlihat.</p>
+        <ul>
+          <li>Halaman layanan untuk setiap bidang hukum</li>
+          <li>Profil tim dan artikel edukasi</li>
+          <li>Tombol konsultasi di setiap halaman</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="alur">
+<section style="padding-top:0">
   <div class="wrap">
-    <div class="label rv">ALUR PENGERJAAN</div>
-    <h3 class="sec rv">Tujuh langkah, tanpa ribet.</h3>
+    <div class="label">ALUR PENGERJAAN</div>
+    <h3 class="sec">Tujuh langkah, tanpa ribet.</h3>
     <div class="step">
-      <div class="glass card rv"><div class="num">1</div><b>Diskusi</b><p>Hubungi kami lewat WhatsApp dan sampaikan kebutuhan usaha Anda.</p></div>
-      <div class="glass card rv d1"><div class="num">2</div><b>Serahkan aset</b><p>Logo, foto usaha, alamat lokasi, jam buka, dan nomor WhatsApp.</p></div>
-      <div class="glass card rv d2"><div class="num">3</div><b>Pengerjaan</b><p>Desain dan website kami kerjakan sesuai kesepakatan.</p></div>
-      <div class="glass card rv"><div class="num">4</div><b>Pengiriman</b><p>Hasil kami kirim untuk Anda periksa.</p></div>
-      <div class="glass card rv d1"><div class="num">5</div><b>Revisi</b><p>Perubahan diproses sesuai kesepakatan yang disetujui.</p></div>
-      <div class="glass card rv d2"><div class="num">6</div><b>Persetujuan</b><p>Anda menyatakan setuju. Kami siapkan proses tayang.</p></div>
-      <div class="glass card rv d3"><div class="num">7</div><b>Tayang</b><p>Website aktif di domain baru Anda, berakhiran .web.id.</p></div>
+      <div class="glass card"><div class="num">1</div><b>Diskusi</b><p>Hubungi kami lewat WhatsApp dan sampaikan kebutuhan usaha Anda.</p></div>
+      <div class="glass card"><div class="num">2</div><b>Serahkan aset</b><p>Logo, foto usaha, alamat lokasi, jam buka, dan nomor WhatsApp.</p></div>
+      <div class="glass card"><div class="num">3</div><b>Pengerjaan</b><p>Desain dan website kami kerjakan sesuai kesepakatan.</p></div>
+      <div class="glass card"><div class="num">4</div><b>Pengiriman</b><p>Hasil kami kirim untuk Anda periksa.</p></div>
+      <div class="glass card"><div class="num">5</div><b>Revisi</b><p>Perubahan diproses sesuai kesepakatan yang disetujui.</p></div>
+      <div class="glass card"><div class="num">6</div><b>Persetujuan</b><p>Anda menyatakan setuju. Kami siapkan proses tayang.</p></div>
+      <div class="glass card"><div class="num">7</div><b>Tayang</b><p>Website aktif di domain baru Anda, berakhiran .web.id.</p></div>
     </div>
-    <div class="btns rv" style="margin-top:24px">
+    <div class="btns" style="margin-top:22px">
       <a class="btn btn-wa" href="https://wa.me/6282261275447?text=Halo%20ARTRISA%2C%20saya%20mau%20konsultasi%20Promo%20Website" target="_blank" rel="noopener">Konsultasi Gratis via WhatsApp</a>
     </div>
   </div>
 </section>
 
-<section>
+<section style="padding-top:0">
   <div class="wrap">
-    <div class="label rv">MENGAPA SATU PINTU</div>
-    <h3 class="sec rv">Satu tim, satu arah.</h3>
+    <div class="label">MENGAPA SATU PINTU</div>
+    <h3 class="sec">Satu tim, satu arah.</h3>
     <div class="grid3">
-      <div class="glass card rv"><b>Warna dan pesan sama</b><p>Logo, website, dan konten memakai gaya yang sama di mana pun pelanggan menemukan Anda.</p></div>
-      <div class="glass card rv d1"><b>Biaya yang jelas</b><p>Harga tertulis di halaman ini. Tidak ada biaya tersembunyi.</p></div>
-      <div class="glass card rv d2"><b>Tetap didampingi</b><p>Setelah tayang, perubahan kecil seperti harga atau foto tetap dibantu lewat WhatsApp.</p></div>
+      <div class="glass card"><b>Warna dan pesan sama</b><p>Logo, website, dan konten memakai gaya yang sama di mana pun pelanggan menemukan Anda.</p></div>
+      <div class="glass card"><b>Biaya yang jelas</b><p>Harga tertulis di halaman ini. Tidak ada biaya tersembunyi.</p></div>
+      <div class="glass card"><b>Tetap didampingi</b><p>Setelah tayang, perubahan kecil seperti harga atau foto tetap dibantu lewat WhatsApp.</p></div>
     </div>
   </div>
 </section>
 
-<section>
+<section style="padding-top:0">
   <div class="wrap">
-    <div class="label rv">AGAR MUDAH DITEMUKAN</div>
-    <h3 class="sec rv">Dasar yang kami kerjakan sejak awal.</h3>
+    <div class="label">AGAR MUDAH DITEMUKAN</div>
+    <h3 class="sec">Dasar yang kami kerjakan sejak awal.</h3>
     <div class="grid4">
-      <div class="glass card rv"><b>Judul jelas</b><p>Setiap halaman menyebut jenis usaha dan kota Anda.</p></div>
-      <div class="glass card rv d1"><b>Ramah HP</b><p>Cepat dan nyaman dibuka dari ponsel.</p></div>
-      <div class="glass card rv d2"><b>Data konsisten</b><p>Nama, alamat, dan WhatsApp sama di website, peta, dan media sosial.</p></div>
-      <div class="glass card rv d3"><b>Konten rutin</b><p>Website yang sering diperbarui lebih relevan di mata Google.</p></div>
+      <div class="glass card"><b>Judul jelas</b><p>Setiap halaman menyebut jenis usaha dan kota Anda.</p></div>
+      <div class="glass card"><b>Ramah HP</b><p>Cepat dan nyaman dibuka dari ponsel.</p></div>
+      <div class="glass card"><b>Data konsisten</b><p>Nama, alamat, dan WhatsApp sama di website, peta, dan media sosial.</p></div>
+      <div class="glass card"><b>Konten rutin</b><p>Website yang sering diperbarui lebih relevan di mata Google.</p></div>
     </div>
-    <p class="rv" style="font-size:12px;color:var(--m);margin-top:12px">Tidak ada yang bisa menjamin peringkat pertama. Hasil dipengaruhi persaingan dan kebiasaan pencarian di daerah Anda.</p>
+    <p class="muted" style="margin-top:12px">Tidak ada yang bisa menjamin peringkat pertama. Hasil dipengaruhi persaingan dan kebiasaan pencarian di daerah Anda.</p>
   </div>
 </section>
 
-<section>
+<section style="padding-top:0">
   <div class="wrap">
-    <div class="label rv">PERTANYAAN</div>
-    <h3 class="sec rv">Pertanyaan yang sering diajukan.</h3>
+    <div class="label">PERTANYAAN</div>
+    <h3 class="sec">Pertanyaan yang sering diajukan.</h3>
     <div class="faq">
-      <details class="glass rv"><summary>Apakah server dan domain sudah termasuk?</summary><p>Ya, untuk Website Siap Pakai sudah termasuk selama tahun pertama. Untuk Kelas Dasar dan Madya, server dan domain Rp400.000 per bulan.</p></details>
-      <details class="glass rv"><summary>Apakah promo ini berlaku sampai kapan?</summary><p>Promo berlaku sampai 30 Desember 2026. Setelah itu berlaku harga reguler.</p></details>
-      <details class="glass rv"><summary>Apa bedanya aplikasi kasir Dasar dan Madya?</summary><p>Kelas Dasar memakai kasir sederhana untuk transaksi harian. Kelas Madya memakai kasir advance dengan diagram dan grafik penjualan.</p></details>
-      <details class="glass rv"><summary>Apakah website bisa diubah nanti?</summary><p>Bisa. Ganti foto, harga, atau teks dibantu lewat WhatsApp.</p></details>
+      <details class="glass"><summary>Apakah server dan domain sudah termasuk?</summary><p>Ya, untuk Website Siap Pakai sudah termasuk selama tahun pertama. Untuk Kelas Dasar dan Madya, server dan domain Rp400.000 per bulan.</p></details>
+      <details class="glass"><summary>Apakah promo ini berlaku sampai kapan?</summary><p>Promo berlaku sampai 30 Desember 2026. Setelah itu berlaku harga reguler.</p></details>
+      <details class="glass"><summary>Apa bedanya aplikasi kasir Dasar dan Madya?</summary><p>Kelas Dasar memakai kasir sederhana untuk transaksi harian. Kelas Madya memakai kasir advance dengan diagram dan grafik penjualan.</p></details>
+      <details class="glass"><summary>Apakah website bisa diubah nanti?</summary><p>Bisa. Ganti foto, harga, atau teks dibantu lewat WhatsApp.</p></details>
     </div>
   </div>
 </section>
 
 <div class="wrap">
-  <div class="close rv">
+  <div class="close">
     <h3>Ambil promo sebelum 30 Desember 2026.</h3>
     <p>Konsultasi gratis, tanpa kewajiban.</p>
-    <div class="btns">
-      <a class="btn btn-wa" href="https://wa.me/6282261275447?text=Halo%20ARTRISA%2C%20saya%20mau%20ambil%20Promo%20Website%20akhir%20tahun%202026" target="_blank" rel="noopener">Hubungi via WhatsApp</a>
-    </div>
+    <a class="btn btn-y" href="https://wa.me/6282261275447?text=Halo%20ARTRISA%2C%20saya%20mau%20ambil%20Promo%20Website%20akhir%20tahun%202026" target="_blank" rel="noopener">Hubungi via WhatsApp</a>
   </div>
   <footer>ARTRISA Production Studio · Stabat, Langkat, Sumatera Utara<br>0822-6127-5447 · artrisa25@gmail.com</footer>
 </div>
 
-<div class="ov" id="ov" onclick="if(event.target===this)closeDemo()">
-  <div class="modal" id="modal" role="dialog" aria-modal="true">
-    <button class="x" onclick="closeDemo()" aria-label="Tutup">×</button>
-    <div id="mbody"></div>
+<div class="ov" id="ov" onclick="if(event.target===this)tutup()">
+  <div class="modal" role="dialog" aria-modal="true">
+    <button class="x" onclick="tutup()" aria-label="Tutup">×</button>
+    <div id="isi"></div>
   </div>
 </div>
 
 <script>
+/* ===== paket (contoh website) ===== */
 const DEMO={
-  siap:{t:"Website Siap Pakai",d:"Contoh tampilan website satu halaman untuk usaha Anda.",mock:"simple",list:["Profil usaha dan layanan","Galeri foto","Peta lokasi Google Maps","Tombol WhatsApp","Tampilan rapi di HP"],price:"Rp599.000 / tahun · server dan domain termasuk"},
-  dasar:{t:"Kelas Dasar",d:"Contoh website sampai 5 halaman, dengan aplikasi kasir sederhana dan catatan keuangan.",mock:"kasir",list:["Sampai 5 halaman","Galeri foto dan kontak","Aplikasi kasir sederhana","Catatan keuangan harian","Tombol WhatsApp di setiap halaman"],price:"Rp2.000.000 sekali bayar · server dan domain Rp400.000 / bulan"},
-  madya:{t:"Kelas Madya",d:"Contoh website 5 sampai 10 halaman, dengan katalog, kasir advance, dan grafik keuangan.",mock:"chart",list:["5 sampai 10 halaman","Katalog produk dengan foto dan harga","Formulir pemesanan","Kasir advance dengan diagram","Catatan keuangan dengan grafik"],price:"Rp3.500.000 sekali bayar · server dan domain Rp400.000 / bulan"}
+  siap:{t:"Website Siap Pakai",d:"Contoh tampilan website satu halaman untuk usaha Anda.",list:["Profil usaha dan layanan","Galeri foto","Peta lokasi Google Maps","Tombol WhatsApp","Tampilan rapi di HP"],price:"Rp599.000 / tahun · server dan domain termasuk"},
+  dasar:{t:"Kelas Dasar",d:"Contoh website sampai 5 halaman, dengan aplikasi kasir sederhana dan catatan keuangan.",list:["Sampai 5 halaman","Galeri foto dan kontak","Aplikasi kasir sederhana","Catatan keuangan harian","Tombol WhatsApp di setiap halaman"],price:"Rp2.000.000 sekali bayar · server dan domain Rp400.000 / bulan"},
+  madya:{t:"Kelas Madya",d:"Contoh website 5 sampai 10 halaman, dengan katalog, kasir advance, dan grafik keuangan.",list:["5 sampai 10 halaman","Katalog produk dengan foto dan harga","Formulir pemesanan","Kasir advance dengan diagram","Catatan keuangan dengan grafik"],price:"Rp3.500.000 sekali bayar · server dan domain Rp400.000 / bulan"}
 };
-function mockSimple(){
-  return `<div class="mock"><div class="mock-bar"><i></i><i></i><i></i><span>usahaanda.web.id</span></div>
-    <div class="mock-hero"><b>Nama Usaha Anda</b><small>Layanan terbaik di Stabat</small><div class="mock-btns"><span>WhatsApp</span><span class="g">Lihat Layanan</span></div></div>
-    <div class="mock-body"><div></div><div></div><div></div></div></div>`;
-}
-function mockKasir(){
-  return `<div class="mock"><div class="mock-bar"><i></i><i></i><i></i><span>usahaanda.web.id/kasir</span></div>
-    <div class="app">
-      <div class="kas"><b>Kasir</b>
-        <div class="ln"><span>Spanduk 3x1</span><span>Rp150.000</span></div>
-        <div class="ln"><span>Stiker A3 x5</span><span>Rp75.000</span></div>
-        <div class="tot"><span>Total</span><span>Rp225.000</span></div>
-        <span class="pill">Lunas · Tunai</span>
-      </div>
-      <div class="kas"><b>Catatan keuangan</b>
-        <div class="ln"><span>Pemasukan</span><span>Rp1.250.000</span></div>
-        <div class="ln"><span>Pengeluaran</span><span>Rp480.000</span></div>
-        <div class="tot"><span>Laba</span><span>Rp770.000</span></div>
-      </div>
+
+/* ===== aplikasi ===== */
+const rp=n=>"Rp"+Number(n||0).toLocaleString("id-ID");
+const WA=t=>"https://wa.me/6282261275447?text="+encodeURIComponent(t);
+const tglPendek=d=>d.toLocaleDateString("id-ID",{day:"numeric",month:"short"});
+const APPS=[
+{id:"kasir",ic:"🧾",kat:"PENJUALAN",judul:"Kasir Harian",
+ masalah:"Pencatatan penjualan masih ditulis tangan, sering salah hitung, dan kembalian sering keliru saat ramai.",
+ solusi:"Pilih barang, total dihitung otomatis, dan kembalian langsung terlihat. Transaksi tersimpan rapi di satu tempat.",
+ render(el){
+  const items=[{n:"Kopi Susu",h:18000},{n:"Roti Bakar",h:15000},{n:"Nasi Goreng",h:22000},{n:"Es Teh",h:5000}];
+  const cart={};
+  function draw(){
+   let total=0;
+   const list=items.map((it,i)=>{const q=cart[i]||0;total+=q*it.h;return `<div class="li"><div>${it.n}<br><small>${rp(it.h)}</small></div><div class="qty"><button data-m="${i}">−</button><span>${q}</span><button data-p="${i}">+</button></div></div>`}).join("");
+   el.innerHTML=`<div class="demo"><div class="demo-head"><b>Transaksi baru</b><span>SIMULASI</span></div>${list}
+    <div class="tot"><span>Total</span><span>${rp(total)}</span></div>
+    <div style="margin-top:12px"><input id="bayar" type="number" placeholder="Uang diterima (Rp)"></div>
+    <div class="row" style="margin-top:8px"><button class="btn btn-b" id="hit">Hitung kembalian</button><button class="btn btn-g" id="reset">Reset</button></div>
+    <div id="kembali" class="muted" style="margin-top:8px"></div>
+    <div id="ok" class="msg">Transaksi tersimpan. Struk siap dikirim.</div></div>`;
+   el.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{cart[b.dataset.p]=(cart[b.dataset.p]||0)+1;draw()});
+   el.querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>{cart[b.dataset.m]=Math.max(0,(cart[b.dataset.m]||0)-1);draw()});
+   el.querySelector("#hit").onclick=()=>{
+    const bayar=Number(el.querySelector("#bayar").value||0);
+    el.querySelector("#kembali").textContent= total===0?"Pilih barang dulu.": bayar<total?`Uang kurang ${rp(total-bayar)}.`:`Kembalian: ${rp(bayar-total)}`;
+    if(total>0&&bayar>=total)el.querySelector("#ok").classList.add("show");
+   };
+   el.querySelector("#reset").onclick=()=>{Object.keys(cart).forEach(k=>delete cart[k]);draw()};
+  }
+  draw();
+ }},
+{id:"keuangan",ic:"📒",kat:"KEUANGAN",judul:"Catatan Keuangan",
+ masalah:"Uang masuk dan keluar tercampur, tidak tahu laba bersih sebenarnya, dan pengeluaran kecil sering terlupa.",
+ solusi:"Setiap pemasukan dan pengeluaran dicatat dalam hitungan detik. Laba bersih langsung terlihat tanpa hitung manual.",
+ render(el){
+  const data=[{j:"in",k:"Penjualan hari ini",a:850000},{j:"out",k:"Beli bahan baku",a:320000},{j:"out",k:"Listrik",a:90000}];
+  function draw(){
+   const masuk=data.filter(d=>d.j==="in").reduce((s,d)=>s+d.a,0);
+   const keluar=data.filter(d=>d.j==="out").reduce((s,d)=>s+d.a,0);
+   el.innerHTML=`<div class="demo"><div class="demo-head"><b>Ringkasan</b><span>SIMULASI</span></div>
+    <div class="stat"><div><b style="color:var(--ok)">${rp(masuk)}</b><span>Masuk</span></div><div><b style="color:var(--bad)">${rp(keluar)}</b><span>Keluar</span></div><div><b>${rp(masuk-keluar)}</b><span>Laba</span></div></div>
+    ${data.map((d,i)=>`<div class="li"><div>${d.k}<br><small>${d.j==="in"?"Pemasukan":"Pengeluaran"}</small></div><div><b style="color:${d.j==="in"?"var(--ok)":"var(--bad)"}">${d.j==="in"?"+":"−"}${rp(d.a)}</b> <button class="btn btn-del" data-i="${i}">Hapus</button></div></div>`).join("")}
+    <div class="blok" style="margin-top:12px"><div class="grid2">
+     <select id="jn"><option value="in">Pemasukan</option><option value="out">Pengeluaran</option></select>
+     <input id="ket" placeholder="Keterangan">
+     <input id="nom" type="number" placeholder="Jumlah (Rp)">
+     <button class="btn btn-b" id="tambah">Tambah catatan</button>
+    </div></div></div>`;
+   el.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>{data.splice(+b.dataset.i,1);draw()});
+   el.querySelector("#tambah").onclick=()=>{
+    const k=el.querySelector("#ket").value.trim(), a=Number(el.querySelector("#nom").value||0);
+    if(!k||a<=0)return;
+    data.unshift({j:el.querySelector("#jn").value,k,a});draw();
+   };
+  }
+  draw();
+ }},
+{id:"pesanan",ic:"📱",kat:"PEMESANAN",judul:"Menu dan Pesanan Digital",
+ masalah:"Pesanan masuk lewat chat dan DM, sering tertukar, dan pelanggan harus bolak-balik bertanya menu dan harga.",
+ solusi:"Pelanggan pilih menu sendiri dari HP. Pesanan langsung terkirim ke WhatsApp dalam format yang rapi.",
+ render(el){
+  const menu=[{n:"Ayam Geprek",h:20000},{n:"Mie Goreng",h:15000},{n:"Es Jeruk",h:6000}];
+  const cart={};
+  function draw(){
+   let total=0,lines=[];
+   menu.forEach((m,i)=>{const q=cart[i]||0;if(q){total+=q*m.h;lines.push(`${q}x ${m.n} (${rp(q*m.h)})`)}});
+   const pesan=`Halo, saya mau pesan:\n${lines.join("\n")||"-"}\nTotal: ${rp(total)}`;
+   el.innerHTML=`<div class="demo"><div class="demo-head"><b>Menu</b><span>SIMULASI</span></div>
+    ${menu.map((m,i)=>`<div class="li"><div>${m.n}<br><small>${rp(m.h)}</small></div><div class="qty"><button data-m="${i}">−</button><span>${cart[i]||0}</span><button data-p="${i}">+</button></div></div>`).join("")}
+    <div class="tot"><span>Total</span><span>${rp(total)}</span></div>
+    <pre class="wa">${pesan}</pre>
+    <a class="btn btn-wa" style="width:100%" target="_blank" rel="noopener" href="${WA(pesan)}">Kirim pesanan via WhatsApp</a></div>`;
+   el.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{cart[b.dataset.p]=(cart[b.dataset.p]||0)+1;draw()});
+   el.querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>{cart[b.dataset.m]=Math.max(0,(cart[b.dataset.m]||0)-1);draw()});
+  }
+  draw();
+ }},
+{id:"stok",ic:"📦",kat:"PERSEDIAAN",judul:"Pantau Stok Barang",
+ masalah:"Barang sering habis tiba-tiba karena lupa dicek, atau sebaliknya menumpuk dan modal tertahan.",
+ solusi:"Stok berkurang otomatis setiap ada penjualan, dan usaha diberi peringatan saat stok mulai menipis.",
+ render(el){
+  const st=[{n:"Filter Air",s:12},{n:"Kopi Bubuk 250g",s:4},{n:"Tinta Printer",s:0}];
+  const status=s=>s===0?`<span class="pill p-bad">Habis</span>`:s<=5?`<span class="pill p-warn">Menipis</span>`:`<span class="pill p-ok">Aman</span>`;
+  function draw(){
+   el.innerHTML=`<div class="demo"><div class="demo-head"><b>Stok gudang</b><span>SIMULASI</span></div>
+    ${st.map((b,i)=>`<div class="li"><div>${b.n}<br>${status(b.s)}</div><div class="qty"><button data-m="${i}">−</button><span>${b.s}</span><button data-p="${i}">+</button></div></div>`).join("")}
+    <div class="muted" style="margin-top:10px">Stok di bawah 5 ditandai "Menipis". Stok 0 ditandai "Habis".</div></div>`;
+   el.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{st[b.dataset.p].s++;draw()});
+   el.querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>{st[b.dataset.m].s=Math.max(0,st[b.dataset.m].s-1);draw()});
+  }
+  draw();
+ }},
+{id:"booking",ic:"📅",kat:"JADWAL",judul:"Booking Jadwal",
+ masalah:"Jadwal dicatat di buku atau chat, sehingga sering terjadi dua pelanggan memesan jam yang sama.",
+ solusi:"Pelanggan memilih jam yang masih kosong. Jam yang sudah dipesan otomatis tidak bisa dipilih lagi.",
+ render(el){
+  const jam=["09:00","10:00","11:00","13:00","14:00","15:00"];
+  const booked={"10:00":true,"14:00":true};
+  const daftar=[{j:"10:00",n:"Bu Ani"}];
+  let pilih=null;
+  function draw(){
+   el.innerHTML=`<div class="demo"><div class="demo-head"><b>Pilih jam</b><span>SIMULASI</span></div>
+    <div>${jam.map(j=>`<button class="chip ${pilih===j?"on":""}" data-j="${j}" ${booked[j]?"disabled":""}>${j}</button>`).join("")}</div>
+    <div class="blok" style="margin-top:10px"><div class="grid2">
+     <input id="nm" placeholder="Nama pelanggan">
+     <button class="btn btn-b" id="book" ${pilih?"":"disabled"}>${pilih?"Pesan jam "+pilih:"Pilih jam dulu"}</button>
+    </div></div>
+    <div style="margin-top:12px"><b style="font-size:13px">Jadwal hari ini</b>
+     ${daftar.map(d=>`<div class="li"><span>${d.j}</span><span>${d.n}</span></div>`).join("")}
     </div></div>`;
-}
-function mockChart(){
-  return `<div class="mock"><div class="mock-bar"><i></i><i></i><i></i><span>usahaanda.web.id/laporan</span></div>
-    <div class="app" style="grid-template-columns:1fr">
-      <div class="kas"><b>Penjualan 6 bulan terakhir</b>
-        <div class="chart">
-          <i style="--h:35%"></i><i style="--h:52%"></i><i style="--h:44%"></i><i style="--h:70%"></i><i style="--h:62%"></i><i style="--h:90%"></i>
-        </div>
-        <div class="ln"><span>Penjualan bulan ini</span><span>Rp4.800.000</span></div>
-        <div class="ln"><span>Laba bersih</span><span>Rp1.960.000</span></div>
-      </div>
-    </div></div>`;
-}
+   el.querySelectorAll("[data-j]").forEach(b=>b.onclick=()=>{pilih=b.dataset.j;draw()});
+   const btn=el.querySelector("#book");
+   if(btn)btn.onclick=()=>{
+    const n=el.querySelector("#nm").value.trim();
+    if(!n||!pilih)return;
+    booked[pilih]=true;daftar.push({j:pilih,n});daftar.sort((a,b)=>a.j.localeCompare(b.j));pilih=null;draw();
+   };
+  }
+  draw();
+ }},
+{id:"bengkel",ic:"🔧",kat:"BENGKEL",judul:"Kartu Servis Bengkel",
+ masalah:"Riwayat servis motor dan mobil tidak tercatat rapi, pelanggan sering bertanya sudah selesai atau belum, dan estimasi biaya sering berubah tanpa penjelasan.",
+ solusi:"Setiap kendaraan punya kartu servis. Jasa dan sparepart dicatat, estimasi total otomatis, dan status bisa dikirim ke pelanggan dengan satu tombol.",
+ render(el){
+  const tahap=["Antre","Dikerjakan","Selesai diservis"];
+  const kend=[
+   {plat:"BM 1234 AB",m:"Honda Beat",s:0,item:[{n:"Ganti oli",h:45000},{n:"Kampas rem depan",h:120000}]},
+   {plat:"BM 5678 CD",m:"Yamaha NMAX",s:1,item:[{n:"Service rutin",h:85000}]}
+  ];
+  let aktif=0;
+  function draw(){
+   const k=kend[aktif];
+   const total=k.item.reduce((s,i)=>s+i.h,0);
+   el.innerHTML=`<div class="demo"><div class="demo-head"><b>Kartu servis</b><span>SIMULASI</span></div>
+    <div>${kend.map((x,i)=>`<button class="chip ${i===aktif?"on":""}" data-a="${i}">${x.plat}</button>`).join("")}</div>
+    <div class="blok" style="margin-top:10px"><b>${k.m} · ${k.plat}</b><span class="pill p-info">${tahap[k.s]}</span></div>
+    <div style="margin-top:10px">${k.item.map((i,j)=>`<div class="li"><span>${i.n}</span><span>${rp(i.h)} <button class="btn btn-del" data-d="${j}">Hapus</button></span></div>`).join("")||'<div class="muted">Belum ada jasa.</div>'}</div>
+    <div class="tot"><span>Estimasi biaya</span><span>${rp(total)}</span></div>
+    <div class="grid2" style="margin-top:12px"><input id="jn" placeholder="Jasa atau sparepart"><input id="jh" type="number" placeholder="Harga (Rp)"></div>
+    <div class="row" style="margin-top:8px"><button class="btn btn-b" id="tm">Tambah ke estimasi</button><button class="btn btn-g" id="nx" ${k.s>=2?"disabled":""}>Naik status</button></div>
+    <a class="btn btn-wa" style="width:100%;margin-top:10px" target="_blank" rel="noopener" href="${WA(`Motor ${k.m} (${k.plat}) status: ${tahap[k.s]}. Estimasi ${rp(total)}.`)}">Kirim update ke pelanggan</a></div>`;
+   el.querySelectorAll("[data-a]").forEach(b=>b.onclick=()=>{aktif=+b.dataset.a;draw()});
+   el.querySelectorAll("[data-d]").forEach(b=>b.onclick=()=>{k.item.splice(+b.dataset.d,1);draw()});
+   el.querySelector("#tm").onclick=()=>{
+    const n=el.querySelector("#jn").value.trim(), h=Number(el.querySelector("#jh").value||0);
+    if(!n||h<=0)return;
+    k.item.push({n,h});draw();
+   };
+   const nx=el.querySelector("#nx");
+   if(nx)nx.onclick=()=>{k.s++;draw()};
+  }
+  draw();
+ }},
+{id:"grosir",ic:"🏬",kat:"GROSIR",judul:"Pesanan Grosir Bertingkat",
+ masalah:"Harga grosir dan eceran sering tertukar, syarat minimal pembelian tidak jelas, dan pesanan besar sering salah hitung.",
+ solusi:"Harga grosir berlaku otomatis saat jumlah beli mencapai minimal. Total dan penghematan langsung terlihat sebelum pesanan dikirim.",
+ render(el){
+  const produk=[{n:"Minyak Goreng 2L",e:38000,g:34000,min:6},{n:"Beras 5kg",e:72000,g:66000,min:4},{n:"Gula 1kg",e:16000,g:14500,min:10}];
+  const cart={};
+  function draw(){
+   let total=0,hemat=0,lines=[];
+   produk.forEach((p,i)=>{
+    const q=cart[i]||0; const grosir=q>=p.min; const harga=grosir?p.g:p.e;
+    total+=q*harga; if(grosir)hemat+=q*(p.e-p.g);
+    if(q)lines.push(`${q}x ${p.n} @${rp(harga)}`);
+   });
+   const pesan=`Pesanan grosir:\n${lines.join("\n")||"-"}\nTotal: ${rp(total)}`;
+   el.innerHTML=`<div class="demo"><div class="demo-head"><b>Daftar harga</b><span>SIMULASI</span></div>
+    ${produk.map((p,i)=>{const q=cart[i]||0;const g=q>=p.min;return `<div class="li"><div>${p.n}<br><small>Eceran ${rp(p.e)} · Grosir ${rp(p.g)} (min ${p.min})</small><br>${g?'<span class="pill p-ok">Harga grosir berlaku</span>':`<span class="pill p-info">Tambah ${Math.max(0,p.min-q)} lagi untuk grosir</span>`}</div><div class="qty"><button data-m="${i}">−</button><span>${q}</span><button data-p="${i}">+</button></div></div>`}).join("")}
+    <div class="stat" style="margin-top:12px"><div><b>${rp(total)}</b><span>Total</span></div><div><b style="color:var(--ok)">${rp(hemat)}</b><span>Hemat</span></div><div><b>${lines.length}</b><span>Jenis barang</span></div></div>
+    <a class="btn btn-wa" style="width:100%" target="_blank" rel="noopener" href="${WA(pesan)}">Kirim pesanan grosir</a></div>`;
+   el.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{cart[b.dataset.p]=(cart[b.dataset.p]||0)+1;draw()});
+   el.querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>{cart[b.dataset.m]=Math.max(0,(cart[b.dataset.m]||0)-1);draw()});
+  }
+  draw();
+ }},
+{id:"notaris",ic:"📜",kat:"KANTOR NOTARIS",judul:"Checklist Berkas Notaris",
+ masalah:"Berkas klien kurang lengkap baru ketahuan saat akan dibuat akta, sehingga jadwal mundur dan klien kecewa.",
+ solusi:"Setiap klien punya checklist berkas. Progres terlihat jelas, dan proses akta hanya dijadwalkan saat semua berkas lengkap.",
+ render(el){
+  const klien=[
+   {n:"PT Maju Jaya",j:"Akta pendirian",b:[{n:"KTP direktur",ok:true},{n:"NPWP perusahaan",ok:true},{n:"Surat domisili",ok:false}]},
+   {n:"Ibu Rina",j:"Akta jual beli",b:[{n:"Sertifikat tanah",ok:true},{n:"KTP penjual dan pembeli",ok:false}]}
+  ];
+  let aktif=0;
+  function draw(){
+   const k=klien[aktif];
+   const ok=k.b.filter(x=>x.ok).length, pct=Math.round(ok/k.b.length*100), lengkap=ok===k.b.length;
+   el.innerHTML=`<div class="demo"><div class="demo-head"><b>Berkas klien</b><span>SIMULASI</span></div>
+    <div>${klien.map((x,i)=>`<button class="chip ${i===aktif?"on":""}" data-a="${i}">${x.n}</button>`).join("")}</div>
+    <div class="blok" style="margin-top:10px"><b>${k.j}</b>
+     <div class="bar"><i style="width:${pct}%"></i></div>
+     <div class="muted">${ok} dari ${k.b.length} berkas lengkap</div>
+    </div>
+    <div style="margin-top:10px">${k.b.map((x,j)=>`<div class="li"><span>${x.n}</span><button class="btn ${x.ok?"btn-g":"btn-y"}" data-t="${j}">${x.ok?"Sudah ada":"Belum"}</button></div>`).join("")}</div>
+    <div class="msg ${lengkap?"show":"bad show"}">${lengkap?"Berkas lengkap. Akta siap dijadwalkan.":"Masih ada berkas yang belum lengkap."}</div>
+    <div class="row" style="margin-top:10px"><input id="bn" placeholder="Tambah berkas baru"><button class="btn btn-b" id="tb">Tambah</button></div></div>`;
+   el.querySelectorAll("[data-a]").forEach(b=>b.onclick=()=>{aktif=+b.dataset.a;draw()});
+   el.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>{k.b[+b.dataset.t].ok=!k.b[+b.dataset.t].ok;draw()});
+   el.querySelector("#tb").onclick=()=>{
+    const n=el.querySelector("#bn").value.trim(); if(!n)return;
+    k.b.push({n,ok:false}); draw();
+   };
+  }
+  draw();
+ }},
+{id:"hukum",ic:"⚖️",kat:"KANTOR HUKUM",judul:"Jadwal Sidang dan Tenggat",
+ masalah:"Tenggat sidang dan batas waktu pengajuan terlewat karena tersebar di catatan, kalender pribadi, dan pesan singkat.",
+ solusi:"Semua dikumpulkan dalam satu daftar yang diurutkan dari tenggat terdekat, dengan hitung mundur hari sehingga tidak ada yang terlewat.",
+ render(el){
+  const hariIni=new Date(); hariIni.setHours(0,0,0,0);
+  const tambah=n=>{const d=new Date(hariIni);d.setDate(d.getDate()+n);return d};
+  const kasus=[
+   {k:"Sengketa tanah",kl:"Pak Budi",t:tambah(2),c:"Sidang pertama"},
+   {k:"Wanprestasi kontrak",kl:"CV Sinar",t:tambah(9),c:"Kirim jawaban"},
+   {k:"Perceraian",kl:"Ibu Sari",t:tambah(-1),c:"Berkas diserahkan"}
+  ];
+  function sisa(t){const d=Math.round((t-hariIni)/864e5);return d<0?`<span class="pill p-bad">Lewat ${-d} hari</span>`:d===0?`<span class="pill p-warn">Hari ini</span>`:`<span class="pill ${d<=3?"p-warn":"p-info"}">${d} hari lagi</span>`}
+  function draw(){
+   const urut=[...kasus].sort((a,b)=>a.t-b.t);
+   el.innerHTML=`<div class="demo"><div class="demo-head"><b>Tenggat terdekat</b><span>SIMULASI</span></div>
+    ${urut.map(x=>`<div class="li"><div>${x.k}<br><small>${x.kl} · ${x.c} · ${tglPendek(x.t)}</small></div>${sisa(x.t)}</div>`).join("")}
+    <div class="blok" style="margin-top:12px"><div class="grid2">
+     <input id="kk" placeholder="Nama perkara">
+     <input id="kl" placeholder="Nama klien">
+     <input id="ct" placeholder="Catatan singkat">
+     <input id="tt" type="date">
+     <button class="btn btn-b" id="tk">Tambah ke daftar</button>
+    </div></div></div>`;
+   el.querySelector("#tk").onclick=()=>{
+    const k=el.querySelector("#kk").value.trim(), kl=el.querySelector("#kl").value.trim(), c=el.querySelector("#ct").value.trim(), v=el.querySelector("#tt").value;
+    if(!k||!v)return;
+    const [y,m,d]=v.split("-").map(Number);
+    kasus.push({k,kl:kl||"-",t:new Date(y,m-1,d),c:c||"-"}); draw();
+   };
+  }
+  draw();
+ }},
+{id:"developer",ic:"🏘️",kat:"DEVELOPER RUMAH",judul:"Progres Unit dan Cicilan",
+ masalah:"Pembeli rumah sering bertanya soal progres pembangunan dan tagihan, sementara tim sales dan keuangan sibuk menjawab satu per satu.",
+ solusi:"Setiap unit punya halaman progres dan daftar termin. Pembeli bisa melihat tahap bangunan dan status pembayaran sendiri.",
+ render(el){
+  const tahap=["Persiapan lahan","Pondasi","Dinding","Atap","Finishing","Serah terima"];
+  const unit=[
+   {u:"Blok A-01",p:"Pak Hasan",t:2,termin:[{n:"DP",h:10000000,lunas:true},{n:"Termin 1",h:15000000,lunas:true},{n:"Termin 2",h:15000000,lunas:false}]},
+   {u:"Blok A-02",p:"Ibu Dewi",t:0,termin:[{n:"DP",h:10000000,lunas:true},{n:"Termin 1",h:15000000,lunas:false}]}
+  ];
+  let aktif=0;
+  function draw(){
+   const u=unit[aktif];
+   const pct=Math.round(u.t/(tahap.length-1)*100);
+   const lunas=u.termin.filter(t=>t.lunas).reduce((s,t)=>s+t.h,0);
+   const sisa=u.termin.filter(t=>!t.lunas).reduce((s,t)=>s+t.h,0);
+   el.innerHTML=`<div class="demo"><div class="demo-head"><b>Progres unit</b><span>SIMULASI</span></div>
+    <div>${unit.map((x,i)=>`<button class="chip ${i===aktif?"on":""}" data-a="${i}">${x.u}</button>`).join("")}</div>
+    <div class="blok" style="margin-top:10px"><b>${u.u} · ${u.p}</b>
+     <div class="bar"><i style="width:${pct}%"></i></div>
+     <div class="muted">Tahap sekarang: <b style="color:var(--b)">${tahap[u.t]}</b> (${pct}%)</div>
+     <div class="row" style="margin-top:8px"><button class="btn btn-g" id="nt" ${u.t>=tahap.length-1?"disabled":""}>Tandai tahap selesai</button></div>
+    </div>
+    <div style="margin-top:10px"><b style="font-size:13px">Pembayaran</b>
+     ${u.termin.map((t,j)=>`<div class="li"><div>${t.n}<br><small>${rp(t.h)}</small></div><button class="btn ${t.lunas?"btn-g":"btn-y"}" data-l="${j}">${t.lunas?"Lunas":"Belum lunas"}</button></div>`).join("")}
+    </div>
+    <div class="stat" style="margin-top:10px"><div><b style="color:var(--ok)">${rp(lunas)}</b><span>Sudah dibayar</span></div><div><b style="color:var(--bad)">${rp(sisa)}</b><span>Sisa</span></div><div><b>${u.t+1}/${tahap.length}</b><span>Tahap</span></div></div>
+    <a class="btn btn-wa" style="width:100%" target="_blank" rel="noopener" href="${WA(`Update unit ${u.u}: tahap ${tahap[u.t]} (${pct}%). Sudah dibayar ${rp(lunas)}, sisa ${rp(sisa)}.`)}">Kirim update ke pembeli</a></div>`;
+   el.querySelectorAll("[data-a]").forEach(b=>b.onclick=()=>{aktif=+b.dataset.a;draw()});
+   el.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>{const t=u.termin[+b.dataset.l];t.lunas=!t.lunas;draw()});
+   const nt=el.querySelector("#nt");
+   if(nt)nt.onclick=()=>{u.t++;draw()};
+  }
+  draw();
+ }}
+];
+
+/* render kartu aplikasi */
+document.getElementById("daftar").innerHTML=APPS.map(a=>`
+ <button class="glass app" onclick="buka('${a.id}')">
+  <div class="ic">${a.ic}</div>
+  <div>
+   <div class="kat">${a.kat}</div>
+   <h4>${a.judul}</h4>
+   <p>${a.masalah}</p>
+   <div class="go">Coba demo →</div>
+  </div>
+ </button>`).join("");
+
+/* ===== pop up ===== */
 let lastFocus=null;
-function openDemo(k){
-  const d=DEMO[k];if(!d)return;
+function buka(id){
   lastFocus=document.activeElement;
-  const m=d.mock==="kasir"?mockKasir():d.mock==="chart"?mockChart():mockSimple();
-  document.getElementById("mbody").innerHTML=`
-    <h3>${d.t}</h3>
-    <p class="mdesc">${d.d}</p>
-    ${m}
-    <ul class="mlist">${d.list.map(x=>`<li>${x}</li>`).join("")}</ul>
-    <p class="mdesc" style="margin-top:12px;font-weight:800;color:#0B3D91">${d.price}</p>
-    <a class="btn btn-wa mbtn" target="_blank" rel="noopener" href="https://wa.me/6282261275447?text=${encodeURIComponent("Halo ARTRISA, saya tertarik "+d.t+" (Promo Akhir Tahun 2026)")}">Pesan ${d.t} via WhatsApp</a>`;
+  const a=APPS.find(x=>x.id===id);
+  if(a) show(`
+    <div style="display:flex;gap:12px;align-items:center;margin-bottom:14px"><div class="ic" style="width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,var(--b),var(--b3));display:grid;place-items:center;font-size:22px">${a.ic}</div><div><div class="kat" style="font-size:10px;font-weight:800;color:var(--b);letter-spacing:.6px">${a.kat}</div><h2>${a.judul}</h2></div></div>
+    <div class="mgrid">
+      <div style="display:grid;gap:10px;align-content:start">
+        <div class="blok"><b>RUMUSAN MASALAH</b><p>${a.masalah}</p></div>
+        <div class="blok"><b>SOLUSI</b><p>${a.solusi}</p></div>
+      </div>
+      <div id="demo-area"></div>
+    </div>`, ()=>a.render(document.getElementById("demo-area")));
+}
+function openDemo(k){
+  lastFocus=document.activeElement;
+  const d=DEMO[k]; if(!d)return;
+  show(`<h2>${d.t}</h2><p class="muted" style="margin:6px 0 12px">${d.d}</p>
+   <ul style="margin:0 0 10px 18px;font-size:14px;line-height:1.8">${d.list.map(x=>`<li>${x}</li>`).join("")}</ul>
+   <p style="font-weight:800;color:var(--b);margin-bottom:14px">${d.price}</p>
+   <a class="btn btn-wa" style="width:100%" target="_blank" rel="noopener" href="${WA("Halo ARTRISA, saya tertarik "+d.t+" (Promo Akhir Tahun 2026)")}">Pesan ${d.t} via WhatsApp</a>`);
+}
+function show(html,after){
+  document.getElementById("isi").innerHTML=html;
   document.getElementById("ov").classList.add("show");
   document.body.style.overflow="hidden";
+  if(after)after();
   document.querySelector(".x").focus();
 }
-function closeDemo(){
+function tutup(){
   document.getElementById("ov").classList.remove("show");
   document.body.style.overflow="";
   if(lastFocus&&lastFocus.focus)lastFocus.focus();
 }
-document.addEventListener("keydown",e=>{if(e.key==="Escape")closeDemo()});
-document.querySelectorAll(".pkt[role=button]").forEach(el=>{
-  el.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();el.click()}});
-});
-const io=new IntersectionObserver(es=>{
-  es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}});
-},{threshold:.12,rootMargin:"0px 0px -6% 0px"});
-document.querySelectorAll(".rv").forEach(el=>io.observe(el));
-</script>
+document.addEventListener("keydown",e=>{if(e.key==="Escape")tutup()});
 
-<script>
+/* catatan kunjungan (tidak mempengaruhi tampilan) */
 (function(){
   try{
-    var s=sessionStorage.getItem("artrisa_u");
-    if(s){var p=JSON.parse(s); if(p&&p.token) return;}
+    if(sessionStorage.getItem("artrisa_u"))return;
+    const u=new URLSearchParams(location.search);
+    fetch("/api/track",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({type:"promo_page",pid:null,source:(u.get("utm_source")||"").slice(0,40),campaign:(u.get("utm_campaign")||"").slice(0,60)}),keepalive:true}).catch(()=>{});
   }catch(e){}
-  var u=new URLSearchParams(location.search);
-  var body=JSON.stringify({type:"promo_page",pid:null,source:(u.get("utm_source")||"").slice(0,40),campaign:(u.get("utm_campaign")||"").slice(0,60)});
-  try{fetch("/api/track",{method:"POST",headers:{"Content-Type":"application/json"},body:body,keepalive:true}).catch(function(){})}catch(e){}
 })();
-</script>
-<script>
-document.querySelectorAll('a[href*="wa.me"]').forEach(function(a){a.addEventListener('click',function(){try{fetch('/api/track',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({type:'promo_wa',pid:null}),keepalive:true}).catch(function(){})}catch(e){}})});
+document.querySelectorAll('a[href*="wa.me"]').forEach(a=>a.addEventListener("click",()=>{
+  try{fetch("/api/track",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({type:"promo_wa",pid:null}),keepalive:true}).catch(()=>{})}catch(e){}
+}));
 </script>
 </body>
 </html>
